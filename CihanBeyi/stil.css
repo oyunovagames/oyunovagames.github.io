@@ -1,0 +1,42 @@
+@font-face{font-family:Baslik;src:url(baslik.ttf);font-weight:700;font-display:swap}
+:root{--kagit:#f7ecd2;--sayfa:#efdfba;--murekkep:#33200f;--soluk:#6d4b28;--altin:#c8932e;--parlak:#ffe3a0;--al:#8c1a14;--gece:#1c0c07;--cizgi:#dcc48f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sayfa);color:var(--murekkep);font:17px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,.dil,nav a,.ozet b{font-family:Baslik,Georgia,serif;font-weight:700;line-height:1.2}
+a{color:var(--al);font-weight:600;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--altin);outline-offset:3px;border-radius:4px}
+.atla{position:absolute;left:-999px}.atla:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:9}
+header{position:relative;background:var(--gece) url(kapak.jpg) 50% 34%/cover;color:#fff;text-align:center;padding:72px 18px 46px;border-bottom:4px solid var(--altin)}
+header::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,12,7,.45),rgba(28,12,7,.62) 55%,rgba(28,12,7,.95))}
+header>*{position:relative}
+.logo{width:min(330px,70vw);height:auto;display:block;margin:0 auto 14px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.6))}
+h1{margin:0;font-size:clamp(28px,5.4vw,46px);color:var(--parlak);text-shadow:0 2px 8px #000}
+header p{margin:12px auto 0;max-width:58ch;color:#fbeed2;text-shadow:0 1px 4px #000}
+.dil{position:absolute;top:16px;right:16px;display:flex;border:2px solid var(--altin);border-radius:8px;overflow:hidden;background:rgba(28,12,7,.8);font-size:15px}
+.dil a,.dil span{padding:9px 15px;color:var(--parlak);text-decoration:none}.dil span{background:linear-gradient(#e8ba57,#b97f1f);color:#2a1405}
+nav{position:sticky;top:0;z-index:5;background:var(--gece);border-bottom:2px solid var(--altin)}
+nav div{max-width:940px;margin:0 auto;display:flex;overflow-x:auto;scrollbar-width:none}
+nav a{flex:1 0 auto;text-align:center;padding:15px 16px;color:var(--parlak);text-decoration:none;font-size:15.5px;white-space:nowrap}
+nav a:hover{background:#4a160e}
+main{max-width:940px;margin:0 auto;padding:30px 16px 56px}
+.ozet{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 26px;padding:0;list-style:none}
+.ozet li{background:var(--al);color:#fff3da;border:2px solid var(--altin);border-radius:10px;padding:16px;font-size:15px;line-height:1.5}
+.ozet b{display:block;font-size:18px;color:var(--parlak);margin-bottom:6px}
+section{background:var(--kagit);border:2px solid var(--altin);outline:1px solid var(--cizgi);outline-offset:-9px;border-radius:12px;padding:34px clamp(22px,5vw,50px);margin:0 0 24px;box-shadow:0 6px 18px rgba(70,40,10,.16)}
+h2{margin:0;font-size:clamp(24px,4vw,33px);color:var(--al)}
+.tarih{margin:4px 0 18px;color:var(--soluk);font-size:15px;padding-bottom:14px;border-bottom:1px solid var(--cizgi)}
+h3{margin:28px 0 6px;font-size:20px;color:#5a2a0c}
+p{margin:0 0 12px}ul,ol{margin:0 0 14px;padding-left:22px}li{margin:0 0 7px}
+.tablo{overflow-x:auto;margin:14px 0 18px;border:1px solid var(--altin);border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:15.5px;line-height:1.5}
+th{background:#5c1710;color:var(--parlak);text-align:left;padding:11px 14px}
+td{padding:12px 14px;vertical-align:top;border-top:1px solid var(--cizgi)}
+tr:nth-child(even) td{background:#f1e2bd}
+.not{background:#f1e2bd;border:1px solid var(--cizgi);border-radius:8px;padding:14px 18px}
+.posta{display:inline-block;background:linear-gradient(#a92a1e,#741510);color:var(--parlak);border:2px solid var(--altin);border-radius:9px;padding:13px 22px;text-decoration:none;overflow-wrap:anywhere}
+footer{background:var(--gece);color:#e7cf9c;text-align:center;padding:24px 16px;border-top:4px solid var(--altin);font-size:15px}
+@media(max-width:820px){.ozet{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.ozet{grid-template-columns:1fr}body{font-size:16.5px}header{padding-top:78px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.dil,.ozet{display:none}section{box-shadow:none;break-inside:auto}}
